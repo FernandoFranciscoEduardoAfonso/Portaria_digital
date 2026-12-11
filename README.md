@@ -86,11 +86,11 @@ Att: Abre o cmd (Linha de comando) no seu computador e na pasta desejada
 
 1. Clona o repositório:
    ```bash
-   git clone https://github.com/teu-usuario/portaria-digital-instic.git
+   git clone https://github.com/FernandoFranciscoEduardoAfonso/Portaria_digital.git
 
 2. Entra na pasta do projeto:
    ```bash
-   cd portaria-digital-instic
+   cd Portaria_digital
 
 3. Compila e corre a aplicação (a base de dados já incluída no repositório):
    ```bash
