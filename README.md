@@ -97,7 +97,16 @@ Att: Abre o cmd (Linha de comando) no seu computador e na pasta desejada
 
 Nota: Se estiveres a usar o IntelliJ IDEA, não precisas de usar o terminal. Basta abrires o projeto e correres a classe Launcher.java diretamente pelo botão de Run.
 
+<div align="center"> <p>Autores:</p> </div> 
+Fernando (Gestor de Projeto e Integração) - Coordenação, controlo de prazos e integração final.
+Bernadeth (Frontend / UI-UX) - Desenho das telas, paleta de cores e responsividade.
+Alécya (Estruturas - Pilhas e Filas) - Implementação das classes genéricas Pilha e Fila.
+Serapião (Estruturas - Listas Ligadas) - Implementação da Lista Simples e Lista Dupla.
+Joaquim (Backend / Câmara) - Lógica de leitura da webcam (ZXing) e extração de dados.
+Edmar (Gestão de Dados) - Métodos CRUD e interação com a base de dados SQLite.
+Simiana (QA / Testes) - Validação de regras de negócio e testes de usabilidade.
 
-<div align="center"> <p>Desenvolvido com 💙 para a disciplina de Estrutura de Dados I - Universidade de Luanda (INSTIC).</p> </div> 
+<div align="center"> <p>Orientador: Prof. Eng. Daniel Kasso.</p> </div> 
+<div align="center"> <p>Disciplina de Estrutura de Dados I - Universidade de Luanda (INSTIC).</p> </div> 
    
 
