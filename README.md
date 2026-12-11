@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Substitui o link abaixo pelo caminho real do teu logotipo no repositório -->
-  <img src="https://raw.githubusercontent.com/teu-usuario/teu-repo/main/assets/images/instic_logo.png" alt="INSTIC Logo" width="200"/>
+  <img src="https://github.com/FernandoFranciscoEduardoAfonso/Portaria_digital/blob/master/src/main/resources/images/instic_logo_branco.png" alt="INSTIC Logo" width="200"/>
   
   <h1>Portaria Digital do INSTIC</h1>
   <p><strong>Sistema inteligente de controlo de entrada e saída para a instituição.</strong></p>
