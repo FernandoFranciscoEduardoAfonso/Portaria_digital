@@ -99,6 +99,6 @@ Att: Abre o cmd (Linha de comando) no seu computador e na pasta desejada
 Nota: Se estiveres a usar o IntelliJ IDEA, não precisas de usar o terminal. Basta abrires o projeto e correres a classe Launcher.java diretamente pelo botão de Run.
 
 
-<div align="center"> <p>Desenvolvido com 💙 para a disciplina de Estrutura de Dados I - Universidade de Luanda (INSTIC).</p> </div> ```
+<div align="center"> <p>Desenvolvido com 💙 para a disciplina de Estrutura de Dados I - Universidade de Luanda (INSTIC).</p> </div> 
    
 
