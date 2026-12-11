@@ -1,0 +1,8 @@
+
+.logotipo {
+    /* O JavaFX resolve o caminho da imagem automaticamente a partir do Classpath */
+    -fx-background-image: url("../images/instic_logo_branco.png");
+    -fx-background-size: contain; /* A imagem adapta-se ao tamanho do painel sem distorcer */
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}

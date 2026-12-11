@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>edu.instic.edi</groupId>
+    <artifactId>Portaria_digital</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+     <dependencies>
+        <!-- Driver para ligar o Java ao SQLite -->
+        <dependency>
+            <groupId>org.xerial</groupId>
+            <artifactId>sqlite-jdbc</artifactId>
+            <version>3.45.1.0</version>
+        </dependency>
+
+         <!-- API do SLF4J (obrigatória para o sqlite-jdbc) -->
+         <dependency>
+             <groupId>org.slf4j</groupId>
+             <artifactId>slf4j-api</artifactId>
+             <version>1.7.36</version>
+         </dependency>
+
+         <!-- Implementação simples para os logs aparecerem na consola -->
+         <dependency>
+             <groupId>org.slf4j</groupId>
+             <artifactId>slf4j-simple</artifactId>
+             <version>1.7.36</version>
+         </dependency>
+
+         <!-- JavaFX Controls: Fornece os botões, tabelas, textos, etc. -->
+         <dependency>
+             <groupId>org.openjfx</groupId>
+             <artifactId>javafx-controls</artifactId>
+             <version>25.0.1</version>
+         </dependency>
+
+         <!-- JavaFX FXML: Permite carregar os ficheiros visuais (telas) -->
+         <dependency>
+             <groupId>org.openjfx</groupId>
+             <artifactId>javafx-fxml</artifactId>
+             <version>25.0.1</version>
+         </dependency>
+
+         <!-- AtlantaFX: Aplica o tema moderno (cores, sombras, botões) -->
+         <dependency>
+             <groupId>io.github.mkpaz</groupId>
+             <artifactId>atlantafx-base</artifactId>
+             <version>2.1.0</version>
+         </dependency>
+
+    </dependencies>
+
+
+</project>
