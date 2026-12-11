@@ -5,7 +5,6 @@
   <h1>Portaria Digital do INSTIC</h1>
   <p><strong>Sistema inteligente de controlo de entrada e saída para a instituição.</strong></p>
 
-  ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)
   ![Disciplina](https://img.shields.io/badge/disciplina-Estrutura%20de%20Dados%20I-blue.svg)
   ![Tech](https://img.shields.io/badge/stack-Java%20%7C%20JavaFX%20%7C%20SQLite%20%7C%20ZXing-orange.svg)
 </div>
